@@ -4,7 +4,7 @@ This repository contains the code for the LDA and QDA classifier on the iris dat
 Three cases of LDA and QDA were investigated:
 1. General Case 
 2. Independent case (Covariance matrix is a diagonal matrix)
-3. Isotropic case (Covariance matrix is a 
+3. Isotropic case (Covariance matrix is a flavor of identity matrix)
 
 # Code
 DistributionPLotter.py is used to plot pairwise feature plots.
